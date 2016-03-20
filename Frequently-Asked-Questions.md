@@ -1,4 +1,4 @@
-## Who runs this thing?
+## Who runs RawGit?
 
 Hi, I'm [Ryan Grove](http://wonko.com/).
 
