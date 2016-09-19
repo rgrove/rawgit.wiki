@@ -58,6 +58,10 @@ To ensure that the CDN always serves the version of the file you want, use a git
 So, instead of a URL like `https://cdn.rawgit.com/user/repo/branch/file`, use a URL like `https://cdn.rawgit.com/user/repo/tag/file` or `https://cdn.rawgit.com/user/repo/commit/file`.
 
 
+## How can I get a GitHub URL with a commit hash to use with the CDN?
+
+![](https://camo.githubusercontent.com/046ef00f68f6936ac132a009135faba5236688aa/68747470733a2f2f63646e2e7261776769742e636f6d2f726a73746f6e652f726a73746f6e652e6769746875622e696f2f623633663866653930333231353165326532326235383933636562373137373734346665386531612f696d672f5261774769744c696e6b696e672e676966)
+
 ## I need guaranteed 100% uptime. Should I use cdn.rawgit.com?
 
 No. RawGit is a free, best-effort service and cannot provide any uptime or support guarantees, even for the CDN. 
