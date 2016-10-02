@@ -76,15 +76,6 @@ Since I run RawGit in my spare time, with my own money and with CDN hosting gene
 [There sure is](https://github.com/rgrove/rawgit/wiki/How-to-redirect-a-RawGit-URL-to-another-URL-or-GitHub-file) (for non-CDN URLs, anyway). But in the future, you might want to consider using URLs based on a tag or commit ref rather than a branch, since tags and commits always represent a single point in time and won't break if you move a file later.
 
 
-## Does RawGit support gists?
-
-Yep. To get the raw URL for a file in a gist, just click the "Raw" button next to the file and copy the URL from the address bar:
-
-![](https://cloud.githubusercontent.com/assets/1465/13340467/58b27fc2-dbe5-11e5-9f8e-01c3bd5714be.png)
-
-Then paste that URL into the widget on RawGit's homepage.
-
-
 ## Can I donate money/Bitcoin/pie to help you out?
 
 It's super nice of you to offer, but I don't need any donations at this time. RawGit's server costs are minimal, and the lovely people at [MaxCDN](http://www.maxcdn.com/) provide RawGit's CDN service free of charge. Thank you though!
