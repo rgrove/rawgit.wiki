@@ -71,6 +71,11 @@ While I do my best to keep things running, things sometimes go wrong. Sometimes 
 Since I run RawGit in my spare time, with my own money and with CDN hosting generously donated by [MaxCDN](http://www.maxcdn.com/), it has a budget that's probably less than you pay for coffee in a given month. My goal is to help other open source developers get their projects up and running, but if you need to serve files that are crucial to your business, you should pay for a host with well-funded infrastructure and uptime guarantees.
 
 
+## Why do anonymous gist URLs return 403 errors?
+
+RawGit doesn't serve anonymous gists because they're frequently used for illegal or abusive content. Sorry.
+
+
 ## I moved a file in my repo and now old RawGit URLs are broken. Is there any way to redirect to the new file?
 
 [There sure is](https://github.com/rgrove/rawgit/wiki/How-to-redirect-a-RawGit-URL-to-another-URL-or-GitHub-file) (for non-CDN URLs, anyway). But in the future, you might want to consider using URLs based on a tag or commit ref rather than a branch, since tags and commits always represent a single point in time and won't break if you move a file later.
